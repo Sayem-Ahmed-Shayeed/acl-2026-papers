@@ -1,6 +1,6 @@
 # ACL 2026 Paper Downloader
 
-Download official PDFs for ACL 2026 accepted main-conference long and short papers. The repository includes the downloader, a paper catalog, tests, and links to partial PDF releases.
+Download official PDFs for ACL 2026 accepted main-conference long and short papers. The repository includes a downloader, a paper catalog, tests, and a partial PDF archive.
 
 Repository: [Sayem-Ahmed-Shayeed/acl-2026-papers](https://github.com/Sayem-Ahmed-Shayeed/acl-2026-papers)
 
@@ -12,14 +12,11 @@ Repository: [Sayem-Ahmed-Shayeed/acl-2026-papers](https://github.com/Sayem-Ahmed
 
 Use the Anthology volume pages to browse papers and download individual PDFs without running the script. Workshops and other proceedings volumes are outside the downloader’s scope.
 
-## PDF releases
+## Bulk PDF download
 
-These GitHub Releases contain partial snapshots, not the complete proceedings:
+The [partial PDF release](https://github.com/Sayem-Ahmed-Shayeed/acl-2026-papers/releases/tag/pdf-snapshot-1) contains 1,526 papers across five TAR archives. Extract each archive separately. The combined CSV manifest maps every archived PDF to its official ACL Anthology record.
 
-- [Initial PDF snapshot](https://github.com/Sayem-Ahmed-Shayeed/acl-2026-papers/releases/tag/pdf-snapshot-1): four TAR archives and a CSV manifest. Extract each archive separately. The manifest links filenames to their official ACL Anthology records and PDFs.
-- [LogosKG update](https://github.com/Sayem-Ahmed-Shayeed/acl-2026-papers/releases/tag/pdf-update-2): the LogosKG paper PDF and its manifest.
-
-For the latest availability, check both releases. For individual papers and the authoritative records, use the ACL Anthology links above.
+The release does not contain the complete proceedings. Use the catalog or ACL Anthology links to find individual papers.
 
 ## Catalog website
 
