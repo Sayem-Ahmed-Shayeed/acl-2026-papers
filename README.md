@@ -1,6 +1,8 @@
 # ACL 2026 Paper Downloader
 
-Download official PDFs for ACL 2026 accepted main-conference long and short papers. The downloader matches the conference’s accepted titles to ACL Anthology records. This repository contains the downloader and tests, not the PDFs.
+Download official PDFs for ACL 2026 accepted main-conference long and short papers. The repository includes the downloader, a paper catalog, tests, and links to partial PDF releases.
+
+Repository: [Sayem-Ahmed-Shayeed/acl-2026-papers](https://github.com/Sayem-Ahmed-Shayeed/acl-2026-papers)
 
 ## Browse the papers
 
@@ -9,6 +11,27 @@ Download official PDFs for ACL 2026 accepted main-conference long and short pape
 - [ACL Anthology: short papers](https://aclanthology.org/volumes/2026.acl-short/)
 
 Use the Anthology volume pages to browse papers and download individual PDFs without running the script. Workshops and other proceedings volumes are outside the downloader’s scope.
+
+## PDF releases
+
+These GitHub Releases contain partial snapshots, not the complete proceedings:
+
+- [Initial PDF snapshot](https://github.com/Sayem-Ahmed-Shayeed/acl-2026-papers/releases/tag/pdf-snapshot-1): four TAR archives and a CSV manifest. Extract each archive separately. The manifest links filenames to their official ACL Anthology records and PDFs.
+- [LogosKG update](https://github.com/Sayem-Ahmed-Shayeed/acl-2026-papers/releases/tag/pdf-update-2): the LogosKG paper PDF and its manifest.
+
+For the latest availability, check both releases. For individual papers and the authoritative records, use the ACL Anthology links above.
+
+## Catalog website
+
+The static site in `site/` lists all 2,294 matched accepted papers. Filter by long or short paper and open the official paper record, PDF, or DOI.
+
+Run it locally from the repository root:
+
+```sh
+python3 -m http.server 8765 --directory site
+```
+
+Then open <http://localhost:8765>. The site uses no package installation or build step.
 
 ## Download
 
@@ -30,6 +53,7 @@ The downloader writes `acl2026-missing.html` in the output directory. Review it 
 
 ```sh
 python3 -m unittest -v
+node --test site/catalog.test.mjs
 ```
 
 The tests run offline.

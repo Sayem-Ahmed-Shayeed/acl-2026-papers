@@ -4,3 +4,4 @@ acl2026-missing.html
 __pycache__/
 *.py[cod]
 /docs/superpowers/
+/.impeccable/shots/
